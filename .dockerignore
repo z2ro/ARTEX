@@ -19,3 +19,20 @@ bench/.env
 bench/scheduler.py
 bench/entrypoint_v2.sh
 bench/seed_v2.sh
+
+# Local secrets and credentials (defense in depth; not a complete allowlist)
+**/.env
+**/.env.*
+**/.ssh
+**/.aws
+**/.kube
+**/.docker
+**/.gnupg
+**/.netrc
+**/.npmrc
+**/.git-credentials
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+**/credentials.json
